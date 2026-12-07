@@ -52,6 +52,7 @@ Each one has an interactive dashboard and a clear note on what the data can and 
 ### More projects
 
 - 🫀 **[CardioMetabolic-LOS-Engine](https://github.com/yosras-dotcomAi/CardioMetabolic-LOS-Engine):** clinical risk stratification and a hospital length-of-stay impact engine.
+- - 🫀 **[CardioMetabolic-LOS-Engine](https://github.com/yosras-dotcomAi/CardioMetabolic-LOS-Engine):** length-of-stay estimates for cath lab and bed planning, with directional ranges and stated assumptions. [Live dashboard](https://cardiometabolic-los-engine-2j65k5attv9hmqj22xofdw.streamlit.app/)
 - 📈 **[health-improvement-programs-analysis](https://github.com/yosras-dotcomAi/health-improvement-programs-analysis):** patients who take part in health improvement programs vs those who don't.
 
 ➡️ [See all my repositories](https://github.com/yosras-dotcomAi?tab=repositories)
