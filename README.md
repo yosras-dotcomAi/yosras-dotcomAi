@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e091b2ad-bd1a-42f0-92f8-cf72e5cc12e7" alt="Yosra El Nagar: from the cath lab to healthcare data" width="100%" />
+  <img src="assets/banner.svg" alt="Yosra El Nagar: from the cath lab to healthcare data" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yosra-nagar-9a6862118/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Based_in-Riyadh_🇸🇦-1B3A5C?style=for-the-badge" alt="Riyadh" />
   <img src="https://img.shields.io/badge/Open_to-Remote_Healthcare_Analytics-2C9C93?style=for-the-badge" alt="Open to remote healthcare analytics" />
+</p>
+
+<p align="center">
+  <img src="assets/stats.svg" alt="10+ years in cath lab and critical care, 6 featured projects, 2 real public datasets, every number labelled" width="100%" />
 </p>
 
 ---
@@ -27,32 +31,43 @@ Now I build **healthcare analytics projects that turn hospital data into decisio
 
 ## 🚀 Featured projects
 
-Each one has an interactive dashboard and a clear note on what the data can and cannot say.
+Each one has code and a plain note on what is real, assumed or synthetic. Click a card to open the live dashboard.
 
-<p align="center">
-  <a href="https://tavi-gcc-market-opportunity-mode-iy7nxbmcjkkcg6eudp7aud.streamlit.app/"><img src="https://github.com/user-attachments/assets/0b20a958-a562-4252-85bc-c02d05ca4677" alt="GCC TAVI Market Opportunity Model" width="100%" /></a><br/>
-  <a href="https://tavi-gcc-market-opportunity-mode-iy7nxbmcjkkcg6eudp7aud.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/TAVI-GCC-market-opportunity-mode">Code</a>
-</p>
-
-<p align="center">
-  <a href="https://hajj-supply-readiness-mufms7udbkasahbxamdeyh.streamlit.app/"><img src="https://github.com/user-attachments/assets/b4ddda81-d0dd-4e88-ab96-9928d10d2297" alt="Hajj Supply Readiness" width="100%" /></a><br/>
-  <a href="https://hajj-supply-readiness-mufms7udbkasahbxamdeyh.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/hajj-supply-readiness">Code</a>
-</p>
-
-<p align="center">
-  <a href="https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/"><img src="https://github.com/user-attachments/assets/8498135f-c399-4f76-abf6-dc3457a5b80c" alt="Cath Lab Access-Site Infection" width="100%" /></a><br/>
-  <a href="https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/cath-lab-access-site-infection">Code</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yosras-dotcomAi/1000-Bed-Hospital-"><img src="https://github.com/user-attachments/assets/e8b4d81c-c952-4183-8c79-83ee56071bc3" alt="1,000-Bed Hospital Capacity" width="100%" /></a><br/>
-  <a href="https://github.com/yosras-dotcomAi/1000-Bed-Hospital-">Code & Repository</a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tavi-gcc-market-opportunity-mode-iy7nxbmcjkkcg6eudp7aud.streamlit.app/"><img src="assets/card-tavi.svg" alt="GCC TAVI Market Opportunity Model" width="100%" /></a>
+      <p align="center"><sub><a href="https://tavi-gcc-market-opportunity-mode-iy7nxbmcjkkcg6eudp7aud.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/TAVI-GCC-market-opportunity-mode">Code</a> · <a href="https://github.com/yosras-dotcomAi/Business-Clinical-Question">Companion study</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/yosras-dotcomAi/diabetes-readmission-risk"><img src="assets/card-readmission.svg" alt="Diabetes 30-Day Readmission Risk" width="100%" /></a>
+      <p align="center"><sub><a href="https://github.com/yosras-dotcomAi/diabetes-readmission-risk">Code</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hajj-supply-readiness-mufms7udbkasahbxamdeyh.streamlit.app/"><img src="assets/card-hajj.svg" alt="Hajj Season Supply Readiness" width="100%" /></a>
+      <p align="center"><sub><a href="https://hajj-supply-readiness-mufms7udbkasahbxamdeyh.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/hajj-supply-readiness">Code</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/"><img src="assets/card-infection.svg" alt="Cath Lab Access-Site Infection" width="100%" /></a>
+      <p align="center"><sub><a href="https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/cath-lab-access-site-infection">Code</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fnrul4q89trrhotapbwfac.streamlit.app/"><img src="assets/card-bed.svg" alt="1,000-Bed Hospital Capacity" width="100%" /></a>
+      <p align="center"><sub><a href="https://fnrul4q89trrhotapbwfac.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/1000-Bed-Hospital-">Code</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cardiometabolic-los-engine-2j65k5attv9hmqj22xofdw.streamlit.app/"><img src="assets/card-los.svg" alt="CardioMetabolic LOS Engine" width="100%" /></a>
+      <p align="center"><sub><a href="https://cardiometabolic-los-engine-2j65k5attv9hmqj22xofdw.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/CardioMetabolic-LOS-Engine">Code</a></sub></p>
+    </td>
+  </tr>
+</table>
 
 ### More projects
 
-- 🫀 **[CardioMetabolic-LOS-Engine](https://github.com/yosras-dotcomAi/CardioMetabolic-LOS-Engine):** clinical risk stratification and a hospital length-of-stay impact engine.
-- - 🫀 **[CardioMetabolic-LOS-Engine](https://github.com/yosras-dotcomAi/CardioMetabolic-LOS-Engine):** length-of-stay estimates for cath lab and bed planning, with directional ranges and stated assumptions. [Live dashboard](https://cardiometabolic-los-engine-2j65k5attv9hmqj22xofdw.streamlit.app/)
 - 📈 **[health-improvement-programs-analysis](https://github.com/yosras-dotcomAi/health-improvement-programs-analysis):** patients who take part in health improvement programs vs those who don't.
 
 ➡️ [See all my repositories](https://github.com/yosras-dotcomAi?tab=repositories)
@@ -66,6 +81,7 @@ Each one has an interactive dashboard and a clear note on what the data can and 
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
@@ -94,6 +110,8 @@ Each one has an interactive dashboard and a clear note on what the data can and 
 - 🔄 Microsoft PL-300 (in preparation)
 
 </details>
+
+---
 
 ---
 
