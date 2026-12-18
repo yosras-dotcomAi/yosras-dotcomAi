@@ -1,48 +1,125 @@
-Hi, I'm Yosra Ngar 👋
-Healthcare Data Analyst | 13 years in nursing & cath lab → Python, SQL & Power BI
-Riyadh, Saudi Arabia · Open to fully remote roles
-I spent 13 years at the bedside — cath lab nurse, charge nurse, and now Nursing Supervisor & Cath Lab Head Nurse supervising around 130 nurses per shift. I know how hospital data is created, where it breaks, and what a number actually means for a patient, a unit, and a manager at 2 a.m.
-Now I turn that clinical experience into healthcare analytics: dashboards, risk and capacity models, and operational tools that help hospitals make better decisions.
-Count first. Blame later. — the rule behind most of my work.
+<p align="center">
+  <img src="banner.svg" alt="Yosra El Nagar: from the cath lab to healthcare data" width="100%" />
+</p>
 
-What I do
-Hospital operations analytics — patient flow, discharge delays, bed capacity, staffing and KPI reporting
-Clinical risk modelling — readmission risk, length of stay, infection surveillance
-Market & commercial analytics — GCC cardiology/TAVI opportunity modelling
-Data storytelling for clinicians — translating analysis into decisions nurses and managers can act on
-Featured projects
-Project
-What it shows
-diabetes-readmission-risk
-Real UCI data, 101,766 encounters. Readmission risk model (ROC-AUC 0.678 vs baseline) with calibration, fairness checks and 58 tests.
-TAVI-GCC-market-opportunity-mode
-GCC TAVI market what-if model across 27 tertiary hubs, with a live Streamlit dashboard and documented sources.
-cath-lab-access-site-infection
-SQL + statistics + Streamlit for cath lab access-site infection surveillance. Simulated data, honestly disclosed.
-CardioMetabolic-LOS-Engine
-Length-of-stay engine with documented inputs, ranges and 78 tests.
-hajj-supply-readiness
-Medical supplies inventory and consumption readiness for Hajj season.
-1000-Bed-Hospital-
-Hospital capacity and operations modelling for a 1,000-bed facility.
-Where a project uses simulated data, it says so clearly. I would rather be honest about data than impressive with it.
-Toolbox
-Python (Pandas, NumPy, Matplotlib) · SQL · Power BI · Excel · Tableau · Streamlit · Git/GitHub · EMR systems · Healthcare KPI reporting · ICD-10/CPT segmentation · CBAHI/JCI KPI monitoring
-Background
-Nursing Supervisor & Cath Lab Head Nurse — Dallah Hospital, Riyadh (2023–present)
-Cath Lab Manager — Medtronic (2021–2022), including healthcare data analysis responsibilities
-Cath Lab Nurse / Charge Nurse — Aswan Heart Center, Magdi Yacoub Heart Foundation, Egypt (2013–2023)
-Associate Degree in Nursing — Gouna Nursing Institute, Egypt (2013)
-Google Data Analytics Professional Certificate · Microsoft PL-300 in progress
-BLS & ACLS (American Heart Association) · Arabic (native), English (fluent)
-Selected results from my clinical leadership work: documentation compliance +18%, critical clinical alert response time improved 12%, regional operational visibility +30% and reporting cycle time −40% at Medtronic.
-Beyond Nursing 🎙️
-I host Beyond Nursing (ما وراء التمريض), where I simplify healthcare data for nurses — a daily video, in Arabic with English captions, built on one rule: a hook, a story, and one usable tool.
-TikTok: @beyond.nursing
-Free tool: 4-Time Discharge Tracker — link in my TikTok bio
-Reference framework: IHI Model for Improvement + PDSA
-Learn. Grow. Inspire. Make a Difference.
-Let's connect
-LinkedIn: linkedin.com/in/yosra-nagar-9a6862118
-GitHub: github.com/yosras-dotcomAi
-Open to fully remote Healthcare Data Analyst roles — full-time, part-time, or contract. If your team needs someone who understands both the ward and the data, let's talk.
+<p align="center">
+  <a href="https://www.linkedin.com/in/yosra-nagar-9a6862118/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Riyadh_🇸🇦-1B3A5C?style=for-the-badge" alt="Riyadh" />
+  <img src="https://img.shields.io/badge/Open_to-Remote_Healthcare_Analytics-2C9C93?style=for-the-badge" alt="Open to remote healthcare analytics" />
+</p>
+
+<p align="center">
+  <img src="stats.svg" alt="10+ years in cath lab and critical care, 6 featured projects, 2 real public datasets, every number labelled" width="100%" />
+</p>
+
+---
+
+## 👋 About me
+
+I spent **10+ years in cardiac catheterization and critical care**, running a cath lab where supplies, cases and infection control had to be right every single day. That taught me how hospitals really work, and where their data goes missing.
+
+Now I build **healthcare analytics projects that turn hospital data into decisions**: market models, simulations, risk engines and interactive dashboards. أهلاً 👋
+
+| In the cath lab | In analytics |
+|---|---|
+| Planning supplies so nothing runs out on the busiest day | Supply simulations that stress-test plans at peak demand |
+| Watching infection and complication rates | Dashboards that make safety metrics visible |
+| Deciding which patients need attention first | Risk stratification and prioritization scoring |
+| Explaining protocols to doctors and teams | Turning numbers into stories executives act on |
+
+---
+
+## 🚀 Featured projects
+
+Each one has code and a plain note on what is real, assumed or synthetic. Click a card to open the live dashboard.
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tavi-gcc-market-opportunity-mode-iy7nxbmcjkkcg6eudp7aud.streamlit.app/"><img src="card-tavi.svg" alt="GCC TAVI Market Opportunity Model" width="100%" /></a>
+      <p align="center"><sub><a href="https://tavi-gcc-market-opportunity-mode-iy7nxbmcjkkcg6eudp7aud.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/TAVI-GCC-market-opportunity-mode">Code</a> · <a href="https://github.com/yosras-dotcomAi/Business-Clinical-Question">Companion study</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/yosras-dotcomAi/diabetes-readmission-risk"><img src="card-readmission.svg" alt="Diabetes 30-Day Readmission Risk" width="100%" /></a>
+      <p align="center"><sub><a href="https://github.com/yosras-dotcomAi/diabetes-readmission-risk">Code</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hajj-supply-readiness-mufms7udbkasahbxamdeyh.streamlit.app/"><img src="card-hajj.svg" alt="Hajj Season Supply Readiness" width="100%" /></a>
+      <p align="center"><sub><a href="https://hajj-supply-readiness-mufms7udbkasahbxamdeyh.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/hajj-supply-readiness">Code</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/"><img src="card-infection.svg" alt="Cath Lab Access-Site Infection" width="100%" /></a>
+      <p align="center"><sub><a href="https://cath-lab-access-site-infection-jtnbpsxxuhgsjclysbwxpr.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/cath-lab-access-site-infection">Code</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fnrul4q89trrhotapbwfac.streamlit.app/"><img src="card-bed.svg" alt="1,000-Bed Hospital Capacity" width="100%" /></a>
+      <p align="center"><sub><a href="https://fnrul4q89trrhotapbwfac.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/1000-Bed-Hospital-">Code</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cardiometabolic-los-engine-2j65k5attv9hmqj22xofdw.streamlit.app/"><img src="card-los.svg" alt="CardioMetabolic LOS Engine" width="100%" /></a>
+      <p align="center"><sub><a href="https://cardiometabolic-los-engine-2j65k5attv9hmqj22xofdw.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/CardioMetabolic-LOS-Engine">Code</a></sub></p>
+    </td>
+  </tr>
+</table>
+
+### More projects
+
+- 📈 **[health-improvement-programs-analysis](https://github.com/yosras-dotcomAi/health-improvement-programs-analysis):** patients who take part in health improvement programs vs those who don't.
+
+➡️ [See all my repositories](https://github.com/yosras-dotcomAi?tab=repositories)
+
+---
+
+## 🛠️ Toolbox
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+**🏥 Healthcare domain:** cardiac cath lab operations · infection control · supply planning · bed capacity · Epic EHR analytics
+
+---
+
+## 🌱 Right now
+
+- 📜 Preparing for **Microsoft PL-300** (Power BI Data Analyst)
+- 🎙️ Building **[Beyond Nursing](https://beyondnursingyn.com)**, a podcast for nurses exploring careers beyond the bedside
+
+<details>
+<summary><b>🎓 Certifications and learning</b></summary>
+
+<br/>
+
+- ✅ Google Data Analytics Professional Certificate (Coursera)
+- ✅ Introduction to Data Analysis Using Python (Google)
+- ✅ Harnessing the Power of Data with Power BI (Microsoft)
+- ✅ Preparing Data for Analysis with Microsoft Excel
+- 🔄 Microsoft PL-300 (in preparation)
+
+</details>
+
+---
+
+---
+
+<p align="center">
+  <b>Working on healthcare analytics, hospital operations or health strategy?</b><br/>
+  <a href="https://www.linkedin.com/in/yosra-nagar-9a6862118/">💬 Let's talk on LinkedIn</a>
+</p>
+
+<p align="center">
+  <img src="footer.svg" alt="" width="100%" />
+</p>
