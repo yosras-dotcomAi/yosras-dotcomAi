@@ -40,8 +40,8 @@ Each one has code and a plain note on what is real, assumed or synthetic. Click 
       <p align="center"><sub><a href="https://tavi-gcc-market-opportunity-mode-iy7nxbmcjkkcg6eudp7aud.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/TAVI-GCC-market-opportunity-mode">Code</a> · <a href="https://github.com/yosras-dotcomAi/Business-Clinical-Question">Companion study</a></sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/yosras-dotcomAi/diabetes-readmission-risk"><img src="card-readmission.svg" alt="Diabetes 30-Day Readmission Risk" width="100%" /></a>
-      <p align="center"><sub><a href="https://github.com/yosras-dotcomAi/diabetes-readmission-risk">Code</a></sub></p>
+      <a href="https://diabetes-readmission-risk-ua57xcpw64mtukccywxzgy.streamlit.app/"><img src="card-readmission.svg" alt="Diabetes 30-Day Readmission Risk" width="100%" /></a>
+      <p align="center"><sub><a href="https://diabetes-readmission-risk-ua57xcpw64mtukccywxzgy.streamlit.app/">Live dashboard</a> · <a href="https://github.com/yosras-dotcomAi/diabetes-readmission-risk">Code</a></sub></p>
     </td>
   </tr>
   <tr>
