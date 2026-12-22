@@ -12,7 +12,7 @@
   <img src="stats.svg" alt="10+ years in cath lab and critical care, 6 featured projects, 2 real public datasets, every number labelled" width="100%" />
 </p>
 
----
+--------
 
 ## 👋 About me
 
