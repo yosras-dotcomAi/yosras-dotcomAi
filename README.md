@@ -116,6 +116,13 @@ Each one has code and a plain note on what is real, assumed or synthetic. Click 
 - 🔄 Microsoft PL-300 (in preparation)
 
 </details>
+---
+
+### 🎆 2026 in numbers, and what's next
+
+- **8 projects** on GitHub, **7 with live dashboards**, built in SQL, Python and Streamlit
+- **222 automated tests** across three of them, and every number labelled as real, assumed or synthetic
+- **Next in 2027:** a Power BI executive dashboard on top of the cath lab data warehouse
 
 ---
 
